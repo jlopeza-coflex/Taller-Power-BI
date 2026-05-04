@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Ventas para Taller de Power BI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "042e70a0-ab15-4318-bbe3-648289a17470"
+  }
+}

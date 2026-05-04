@@ -1,0 +1,37 @@
+PRODUCTO_ID,PRODUCTO_DESC,SUBCATEGORIA_ID,SUBCATEGORIA_DESC,CATEGORIA_ID,CATEGORIA_DESC
+1,iPhone 13,1,Smartphones,1,Electronica
+2,Samsung Galaxy S22,1,Smartphones,1,Electronica
+3,Xiaomi 12,1,Smartphones,1,Electronica
+4,MacBook Air M2,2,Laptops,1,Electronica
+5,Dell XPS 15,2,Laptops,1,Electronica
+6,HP Spectre x360,2,Laptops,1,Electronica
+7,iPad Pro,3,Tablets,1,Electronica
+8,Samsung Tab S8,3,Tablets,1,Electronica
+9,Lenovo Tab P11,3,Tablets,1,Electronica
+10,Cafetera,4,Cocina,2,Hogar
+11,Tostadora,4,Cocina,2,Hogar
+12,Licuadora,4,Cocina,2,Hogar
+13,Aspiradora Robot,5,Limpieza,2,Hogar
+14,Kit de limpieza,5,Limpieza,2,Hogar
+15,Vaporizador,5,Limpieza,2,Hogar
+16,Sillón Reclinable,6,Muebles,2,Hogar
+17,Mesa de Centro,6,Muebles,2,Hogar
+18,Estantería,6,Muebles,2,Hogar
+19,Camisa Casual,7,Hombre,3,Ropa
+20,Pantalón Jean,7,Hombre,3,Ropa
+21,Sudadera,7,Hombre,3,Ropa
+22,Vestido Verano,8,Mujer,3,Ropa
+23,Blusa Elegante,8,Mujer,3,Ropa
+24,Falda Midi,8,Mujer,3,Ropa
+25,Playera Infantil,9,Niños,3,Ropa
+26,Pantalón Deportivo,9,Niños,3,Ropa
+27,Chaqueta,9,Niños,3,Ropa
+28,Manzanas,10,Perecederos,4,Alimentos
+29,Leche,10,Perecederos,4,Alimentos
+30,Pan Fresco,10,Perecederos,4,Alimentos
+31,Pasta,11,No Perecederos,4,Alimentos
+32,Arroz,11,No Perecederos,4,Alimentos
+33,Conservas,11,No Perecederos,4,Alimentos
+34,Jugo de Naranja,12,Bebidas,4,Alimentos
+35,Agua Mineral,12,Bebidas,4,Alimentos
+36,Refresco,12,Bebidas,4,Alimentos

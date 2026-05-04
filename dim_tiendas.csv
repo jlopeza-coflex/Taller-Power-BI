@@ -1,0 +1,101 @@
+TIENDA_ID,TIENDA_DESC,MUNICIPIO_ID,MUNICIPIO_DESC,ESTADO_ID,ESTADO_DESC,PAIS_ID,PAIS_DESC
+1,Tienda Ficticia 1,16,Monterrey,6,Nuevo León,1,México
+2,Tienda Ficticia 2,30,Zapopan,5,Jalisco,1,México
+3,Tienda Ficticia 3,14,Hermosillo,9,Sonora,1,México
+4,Tienda Ficticia 4,17,Nogales,9,Sonora,1,México
+5,Tienda Ficticia 5,21,San Juan del Río,8,Querétaro,1,México
+6,Tienda Ficticia 6,17,Nogales,9,Sonora,1,México
+7,Tienda Ficticia 7,14,Hermosillo,9,Sonora,1,México
+8,Tienda Ficticia 8,5,Cholula,7,Puebla,1,México
+9,Tienda Ficticia 9,14,Hermosillo,9,Sonora,1,México
+10,Tienda Ficticia 10,27,Tuxtla Gutiérrez,3,Chiapas,1,México
+11,Tienda Ficticia 11,20,San Cristóbal de las Casas,3,Chiapas,1,México
+12,Tienda Ficticia 12,9,Córdoba,10,Veracruz,1,México
+13,Tienda Ficticia 13,25,Tijuana,2,Baja California,1,México
+14,Tienda Ficticia 14,22,San Nicolás de los Garza,6,Nuevo León,1,México
+15,Tienda Ficticia 15,15,Mexicali,2,Baja California,1,México
+16,Tienda Ficticia 16,28,Veracruz,10,Veracruz,1,México
+17,Tienda Ficticia 17,17,Nogales,9,Sonora,1,México
+18,Tienda Ficticia 18,24,Tehuacán,7,Puebla,1,México
+19,Tienda Ficticia 19,21,San Juan del Río,8,Querétaro,1,México
+20,Tienda Ficticia 20,15,Mexicali,2,Baja California,1,México
+21,Tienda Ficticia 21,13,Gustavo A. Madero,4,Ciudad de México,1,México
+22,Tienda Ficticia 22,6,Ciudad Obregón,9,Sonora,1,México
+23,Tienda Ficticia 23,5,Cholula,7,Puebla,1,México
+24,Tienda Ficticia 24,20,San Cristóbal de las Casas,3,Chiapas,1,México
+25,Tienda Ficticia 25,18,Puebla,7,Puebla,1,México
+26,Tienda Ficticia 26,26,Tlaquepaque,5,Jalisco,1,México
+27,Tienda Ficticia 27,25,Tijuana,2,Baja California,1,México
+28,Tienda Ficticia 28,26,Tlaquepaque,5,Jalisco,1,México
+29,Tienda Ficticia 29,13,Gustavo A. Madero,4,Ciudad de México,1,México
+30,Tienda Ficticia 30,15,Mexicali,2,Baja California,1,México
+31,Tienda Ficticia 31,25,Tijuana,2,Baja California,1,México
+32,Tienda Ficticia 32,5,Cholula,7,Puebla,1,México
+33,Tienda Ficticia 33,11,Guadalajara,5,Jalisco,1,México
+34,Tienda Ficticia 34,18,Puebla,7,Puebla,1,México
+35,Tienda Ficticia 35,20,San Cristóbal de las Casas,3,Chiapas,1,México
+36,Tienda Ficticia 36,15,Mexicali,2,Baja California,1,México
+37,Tienda Ficticia 37,10,Ensenada,2,Baja California,1,México
+38,Tienda Ficticia 38,11,Guadalajara,5,Jalisco,1,México
+39,Tienda Ficticia 39,4,Calvillo,1,Aguascalientes,1,México
+40,Tienda Ficticia 40,20,San Cristóbal de las Casas,3,Chiapas,1,México
+41,Tienda Ficticia 41,1,Aguascalientes,1,Aguascalientes,1,México
+42,Tienda Ficticia 42,22,San Nicolás de los Garza,6,Nuevo León,1,México
+43,Tienda Ficticia 43,31,Álvaro Obregón,4,Ciudad de México,1,México
+44,Tienda Ficticia 44,21,San Juan del Río,8,Querétaro,1,México
+45,Tienda Ficticia 45,18,Puebla,7,Puebla,1,México
+46,Tienda Ficticia 46,11,Guadalajara,5,Jalisco,1,México
+47,Tienda Ficticia 47,20,San Cristóbal de las Casas,3,Chiapas,1,México
+48,Tienda Ficticia 48,5,Cholula,7,Puebla,1,México
+49,Tienda Ficticia 49,14,Hermosillo,9,Sonora,1,México
+50,Tienda Ficticia 50,7,Corregidora,8,Querétaro,1,México
+51,Tienda Ficticia 51,23,Tapachula,3,Chiapas,1,México
+52,Tienda Ficticia 52,22,San Nicolás de los Garza,6,Nuevo León,1,México
+53,Tienda Ficticia 53,5,Cholula,7,Puebla,1,México
+54,Tienda Ficticia 54,23,Tapachula,3,Chiapas,1,México
+55,Tienda Ficticia 55,20,San Cristóbal de las Casas,3,Chiapas,1,México
+56,Tienda Ficticia 56,30,Zapopan,5,Jalisco,1,México
+57,Tienda Ficticia 57,18,Puebla,7,Puebla,1,México
+58,Tienda Ficticia 58,26,Tlaquepaque,5,Jalisco,1,México
+59,Tienda Ficticia 59,3,Benito Juárez,4,Ciudad de México,1,México
+60,Tienda Ficticia 60,23,Tapachula,3,Chiapas,1,México
+61,Tienda Ficticia 61,9,Córdoba,10,Veracruz,1,México
+62,Tienda Ficticia 62,2,Asientos,1,Aguascalientes,1,México
+63,Tienda Ficticia 63,13,Gustavo A. Madero,4,Ciudad de México,1,México
+64,Tienda Ficticia 64,3,Benito Juárez,4,Ciudad de México,1,México
+65,Tienda Ficticia 65,24,Tehuacán,7,Puebla,1,México
+66,Tienda Ficticia 66,8,Cuauhtémoc,4,Ciudad de México,1,México
+67,Tienda Ficticia 67,9,Córdoba,10,Veracruz,1,México
+68,Tienda Ficticia 68,19,Querétaro,8,Querétaro,1,México
+69,Tienda Ficticia 69,7,Corregidora,8,Querétaro,1,México
+70,Tienda Ficticia 70,4,Calvillo,1,Aguascalientes,1,México
+71,Tienda Ficticia 71,17,Nogales,9,Sonora,1,México
+72,Tienda Ficticia 72,18,Puebla,7,Puebla,1,México
+73,Tienda Ficticia 73,11,Guadalajara,5,Jalisco,1,México
+74,Tienda Ficticia 74,16,Monterrey,6,Nuevo León,1,México
+75,Tienda Ficticia 75,25,Tijuana,2,Baja California,1,México
+76,Tienda Ficticia 76,6,Ciudad Obregón,9,Sonora,1,México
+77,Tienda Ficticia 77,14,Hermosillo,9,Sonora,1,México
+78,Tienda Ficticia 78,17,Nogales,9,Sonora,1,México
+79,Tienda Ficticia 79,16,Monterrey,6,Nuevo León,1,México
+80,Tienda Ficticia 80,26,Tlaquepaque,5,Jalisco,1,México
+81,Tienda Ficticia 81,13,Gustavo A. Madero,4,Ciudad de México,1,México
+82,Tienda Ficticia 82,28,Veracruz,10,Veracruz,1,México
+83,Tienda Ficticia 83,11,Guadalajara,5,Jalisco,1,México
+84,Tienda Ficticia 84,23,Tapachula,3,Chiapas,1,México
+85,Tienda Ficticia 85,17,Nogales,9,Sonora,1,México
+86,Tienda Ficticia 86,23,Tapachula,3,Chiapas,1,México
+87,Tienda Ficticia 87,19,Querétaro,8,Querétaro,1,México
+88,Tienda Ficticia 88,5,Cholula,7,Puebla,1,México
+89,Tienda Ficticia 89,8,Cuauhtémoc,4,Ciudad de México,1,México
+90,Tienda Ficticia 90,18,Puebla,7,Puebla,1,México
+91,Tienda Ficticia 91,28,Veracruz,10,Veracruz,1,México
+92,Tienda Ficticia 92,4,Calvillo,1,Aguascalientes,1,México
+93,Tienda Ficticia 93,7,Corregidora,8,Querétaro,1,México
+94,Tienda Ficticia 94,14,Hermosillo,9,Sonora,1,México
+95,Tienda Ficticia 95,11,Guadalajara,5,Jalisco,1,México
+96,Tienda Ficticia 96,1,Aguascalientes,1,Aguascalientes,1,México
+97,Tienda Ficticia 97,26,Tlaquepaque,5,Jalisco,1,México
+98,Tienda Ficticia 98,19,Querétaro,8,Querétaro,1,México
+99,Tienda Ficticia 99,28,Veracruz,10,Veracruz,1,México
+100,Tienda Ficticia 100,31,Álvaro Obregón,4,Ciudad de México,1,México

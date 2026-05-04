@@ -1,0 +1,109 @@
+table fact_ventas
+	lineageTag: 2accc645-bd61-4654-b969-4f2c9839e367
+
+	measure 'Ventas Totales' = 1--SUM(fact_ventas[VENTA_TOTAL])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 1f16a82c-98e7-4f51-ab6a-c5d8ba92ae0b
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	column FECHA
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 127dec5e-fc02-4597-9955-ea0dd3c54d1a
+		summarizeBy: none
+		sourceColumn: FECHA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column TICKET
+		dataType: int64
+		formatString: 0
+		lineageTag: 8acc997c-cc56-4817-9174-7b66d63efbd1
+		summarizeBy: sum
+		sourceColumn: TICKET
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODUCTO_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: a47589af-65ed-43dd-a232-b1c493641d94
+		summarizeBy: none
+		sourceColumn: PRODUCTO_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIENDA_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 4bb2f7cc-d596-4605-9cbd-2e1c3a2fdc8b
+		summarizeBy: none
+		sourceColumn: TIENDA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CANTIDAD
+		dataType: int64
+		formatString: 0
+		lineageTag: fe633ac4-aa3d-4e47-b6ce-f5d630cdf7d1
+		summarizeBy: sum
+		sourceColumn: CANTIDAD
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRECIO_UNITARIO
+		dataType: double
+		lineageTag: 8ac80cd5-aeca-419b-9f70-ea872784f2f1
+		summarizeBy: sum
+		sourceColumn: PRECIO_UNITARIO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COSTO_UNITARIO
+		dataType: double
+		lineageTag: 083d928e-0f3d-461b-9232-d6ef331af4e6
+		summarizeBy: sum
+		sourceColumn: COSTO_UNITARIO
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column VENTA_TOTAL
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 06ed5530-8ba9-4ab5-ba33-a360af155f3b
+		summarizeBy: sum
+		sourceColumn: VENTA_TOTAL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	column COSTO_TOTAL
+		dataType: double
+		lineageTag: c06dca64-f8f5-475f-9a5f-7d9713cae02e
+		summarizeBy: sum
+		sourceColumn: COSTO_TOTAL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_ventas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\JLOPEZA\Desktop\Taller Power BI\fact_ventas.csv"),[Delimiter=",", Columns=9, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"FECHA", type date}, {"TICKET", Int64.Type}, {"PRODUCTO_ID", Int64.Type}, {"TIENDA_ID", Int64.Type}, {"CANTIDAD", Int64.Type}, {"PRECIO_UNITARIO", type number}, {"COSTO_UNITARIO", type number}, {"VENTA_TOTAL", type number}, {"COSTO_TOTAL", type number}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

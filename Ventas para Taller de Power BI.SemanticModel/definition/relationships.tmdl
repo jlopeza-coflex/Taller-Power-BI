@@ -1,0 +1,17 @@
+relationship 02b676ac-1ad7-4907-9c25-69119882d580
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_tiempo.FECHA
+	toColumn: LocalDateTable_6c88000b-52f1-43be-b3bd-35920b59059f.Date
+
+relationship AutoDetected_b120a2ea-3caf-41a4-81db-ce232567785a
+	fromColumn: fact_ventas.PRODUCTO_ID
+	toColumn: dim_productos.PRODUCTO_ID
+
+relationship AutoDetected_189a334b-7458-4a54-8505-0473daadb451
+	fromColumn: fact_ventas.TIENDA_ID
+	toColumn: dim_tiendas.TIENDA_ID
+
+relationship 2faf15a2-14cf-d2e7-77f3-83aaaaaa2824
+	fromColumn: fact_ventas.FECHA
+	toColumn: dim_tiempo.FECHA
+

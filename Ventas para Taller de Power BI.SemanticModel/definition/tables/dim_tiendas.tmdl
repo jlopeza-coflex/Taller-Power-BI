@@ -1,0 +1,83 @@
+table dim_tiendas
+	lineageTag: 25de3065-4bb7-4ac1-9966-362aa6da4d7c
+
+	column TIENDA_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: c23bc074-4218-46d4-80b3-8228f84da65e
+		summarizeBy: none
+		sourceColumn: TIENDA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIENDA_DESC
+		dataType: string
+		lineageTag: 46ba375a-0fa7-41c0-8755-8a52cbae36a2
+		summarizeBy: none
+		sourceColumn: TIENDA_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column MUNICIPIO_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: b8d89fd8-ca58-4405-9dcf-073c188d4367
+		summarizeBy: none
+		sourceColumn: MUNICIPIO_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column MUNICIPIO_DESC
+		dataType: string
+		lineageTag: b0eceb95-2079-4a2a-9f5d-fe006e9d690a
+		summarizeBy: none
+		sourceColumn: MUNICIPIO_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 59ad608a-afaf-4c7f-9803-cca6f00017ff
+		summarizeBy: none
+		sourceColumn: ESTADO_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_DESC
+		dataType: string
+		lineageTag: 3bd52254-a398-4beb-a70e-28065735ec13
+		summarizeBy: none
+		sourceColumn: ESTADO_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAIS_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: d5dc153c-4dc1-484e-a8e6-19e8ff7c9e29
+		summarizeBy: none
+		sourceColumn: PAIS_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAIS_DESC
+		dataType: string
+		lineageTag: 4a612412-d930-49ac-bad8-1d7d5e190b7f
+		summarizeBy: none
+		sourceColumn: PAIS_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tiendas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\JLOPEZA\Desktop\Taller Power BI\dim_tiendas.csv"),[Delimiter=",", Columns=8, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"TIENDA_ID", Int64.Type}, {"TIENDA_DESC", type text}, {"MUNICIPIO_ID", Int64.Type}, {"MUNICIPIO_DESC", type text}, {"ESTADO_ID", Int64.Type}, {"ESTADO_DESC", type text}, {"PAIS_ID", Int64.Type}, {"PAIS_DESC", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

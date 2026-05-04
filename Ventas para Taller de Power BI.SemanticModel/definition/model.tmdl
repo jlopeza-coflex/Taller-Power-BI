@@ -1,0 +1,23 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_productos","dim_tiempo","dim_tiendas","fact_ventas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_productos
+ref table dim_tiempo
+ref table DateTableTemplate_07a49b88-8058-4515-a597-1daee2897fca
+ref table LocalDateTable_6c88000b-52f1-43be-b3bd-35920b59059f
+ref table dim_tiendas
+ref table fact_ventas
+
+ref cultureInfo es-ES
+

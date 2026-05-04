@@ -1,0 +1,66 @@
+table dim_productos
+	lineageTag: ca9fef37-8b98-4f4c-ba61-23fbc9b6e142
+
+	column PRODUCTO_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 84c8d658-80dd-48fb-9b92-9dbc744e0e40
+		summarizeBy: none
+		sourceColumn: PRODUCTO_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PRODUCTO_DESC
+		dataType: string
+		lineageTag: 310792dc-3313-4054-8488-cd46d59134ee
+		summarizeBy: none
+		sourceColumn: PRODUCTO_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUBCATEGORIA_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: f9eea0cc-57ae-4397-8e14-fc74aa900f91
+		summarizeBy: none
+		sourceColumn: SUBCATEGORIA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SUBCATEGORIA_DESC
+		dataType: string
+		lineageTag: d37348f8-5db5-4551-b767-b4b758b0720b
+		summarizeBy: none
+		sourceColumn: SUBCATEGORIA_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORIA_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 92eb0dc9-8356-4f2e-bfca-d310594be0a9
+		summarizeBy: none
+		sourceColumn: CATEGORIA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORIA_DESC
+		dataType: string
+		lineageTag: 95d96df3-2d6a-49d3-b056-3ed7f2e0f4fb
+		summarizeBy: none
+		sourceColumn: CATEGORIA_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_productos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\JLOPEZA\Desktop\Taller Power BI\dim_productos.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"PRODUCTO_ID", Int64.Type}, {"PRODUCTO_DESC", type text}, {"SUBCATEGORIA_ID", Int64.Type}, {"SUBCATEGORIA_DESC", type text}, {"CATEGORIA_ID", Int64.Type}, {"CATEGORIA_DESC", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

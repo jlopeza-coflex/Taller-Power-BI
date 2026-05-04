@@ -1,0 +1,108 @@
+table dim_tiempo
+	lineageTag: bdee8ad9-20f3-407e-98c4-dc1534b3caba
+
+	column FECHA
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: f76930c4-7312-4ba0-95a6-b267a8bc51bd
+		summarizeBy: none
+		sourceColumn: FECHA
+
+		variation Variación
+			isDefault
+			relationship: 02b676ac-1ad7-4907-9c25-69119882d580
+			defaultHierarchy: LocalDateTable_6c88000b-52f1-43be-b3bd-35920b59059f.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column AÑO_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: c7dd6e74-03df-40b8-a276-41153c7d7379
+		summarizeBy: count
+		sourceColumn: AÑO_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column MES_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 54d75a57-3517-44e8-a87a-233d60e4844e
+		summarizeBy: count
+		sourceColumn: MES_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column MES_DESC
+		dataType: string
+		lineageTag: 435cbd32-39fc-49b4-a831-52f1991f5f24
+		summarizeBy: none
+		sourceColumn: MES_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIA_SEMANA_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 28372e05-f7e3-48f6-9459-8afb70bacce6
+		summarizeBy: count
+		sourceColumn: DIA_SEMANA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIA_SEMANA_DESC
+		dataType: string
+		lineageTag: 1d775b8d-ad6f-4464-a4f0-3f0bba36d34a
+		summarizeBy: none
+		sourceColumn: DIA_SEMANA_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEMANA_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: f95680e5-bcba-42c3-a842-cf829f1caa83
+		summarizeBy: count
+		sourceColumn: SEMANA_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEMANA_DESC
+		dataType: string
+		lineageTag: 2cb00f0f-49d9-478c-a172-4b65a784ad62
+		summarizeBy: none
+		sourceColumn: SEMANA_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	column TRIMESTRE_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: fdb4fd18-85b8-40b3-bed4-e95af0bcf1c4
+		summarizeBy: count
+		sourceColumn: TRIMESTRE_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column TRIMESTRE_DESC
+		dataType: string
+		lineageTag: 6e012848-94fa-41a1-8366-a6ed7d0e337f
+		summarizeBy: none
+		sourceColumn: TRIMESTRE_DESC
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tiempo = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\JLOPEZA\Desktop\Taller Power BI\dim_tiempo.csv"),[Delimiter=",", Columns=10, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"FECHA", type date}, {"AÑO_ID", Int64.Type}, {"MES_ID", Int64.Type}, {"MES_DESC", type text}, {"DIA_SEMANA_ID", Int64.Type}, {"DIA_SEMANA_DESC", type text}, {"SEMANA_ID", Int64.Type}, {"SEMANA_DESC", type text}, {"TRIMESTRE_ID", Int64.Type}, {"TRIMESTRE_DESC", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+
