@@ -1,7 +1,7 @@
 table fact_ventas
 	lineageTag: 2accc645-bd61-4654-b969-4f2c9839e367
 
-	measure 'Ventas Totales' = 1--SUM(fact_ventas[VENTA_TOTAL])
+	measure 'Ventas Totales' = SUM(fact_ventas[VENTA_TOTAL])
 		formatString: \$#,0;(\$#,0);\$#,0
 		lineageTag: 1f16a82c-98e7-4f51-ab6a-c5d8ba92ae0b
 
